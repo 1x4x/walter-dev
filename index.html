@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="sv">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#090a15">
+  <title>Walter Schötz – Systemutvecklare inom C# och .NET</title>
+  <meta name="description" content="Utforska Walter Schötz projekt inom C#, .NET och Blazor. Testa interaktiva exempel och följ lösningarna hela vägen till källkoden på GitHub.">
+  <meta property="og:title" content="Walter Schötz – Systemutvecklare">
+  <meta property="og:description" content="Sex interaktiva exempel från mina projekt i C# och .NET.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="sv_SE">
+  <meta property="og:image" content="https://raw.githubusercontent.com/1x4x/walter-dev/main/assets/night.webp">
+  <meta property="og:image:alt" content="En katt i lila hoodie programmerar vid Stockholms vatten i månsken.">
+  <link rel="icon" href="assets/cat.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/night.webp" as="image" fetchpriority="high">
+  <link rel="preload" href="assets/SpaceGrotesk_700Bold.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <svg class="icons" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-github" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" d="M12 .7a11.6 11.6 0 0 0-3.66 22.61c.58.11.79-.25.79-.56v-2.16c-3.23.7-3.91-1.37-3.91-1.37-.52-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.71.08-.71 1.16.08 1.78 1.19 1.78 1.19 1.03 1.77 2.71 1.26 3.37.97.1-.75.4-1.26.74-1.55-2.58-.29-5.29-1.29-5.29-5.73 0-1.27.45-2.3 1.19-3.11-.12-.3-.52-1.48.11-3.08 0 0 .98-.31 3.19 1.19a11.05 11.05 0 0 1 5.81 0c2.21-1.5 3.18-1.19 3.18-1.19.64 1.6.24 2.78.12 3.08a4.49 4.49 0 0 1 1.19 3.11c0 4.45-2.72 5.43-5.31 5.72.42.36.79 1.07.79 2.15v3.19c0 .31.21.68.8.56A11.6 11.6 0 0 0 12 .7Z"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.3" ry="9.5"/><path d="M3 12h18"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m5 5 14 14m0-14L5 19"/></symbol>
+    <symbol id="i-code" viewBox="0 0 24 24"><path d="m7 6-5.5 6L7 18m10-12 5.5 6L17 18m-3-15-4 18"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="2.1" y="4.4" width="19.8" height="15.2" rx="2.7"/><path d="m3 6 8 6.3a1.7 1.7 0 0 0 2 0L21 6"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M20 3H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h3v3l5-3h8a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2Z"/><path d="M7 11h.12M12 11h.12M17 11h.12" stroke-width="2.8"/></symbol>
+    <symbol id="i-folder" viewBox="0 0 32 28">
+      <path fill="#8653dc" d="M0 4h2V2h10v2h3v2h14v2h2v15h-2v2H2v-2H0z"/>
+      <path fill="#c3a2ff" d="M0 4h2V2h10v2h3v2h14v2H14V6h-3V4H2v8H0z"/>
+      <path fill="#e1d4ff" d="M5 9h23v10H5z"/>
+      <path fill="#a16bff" d="M4 13h2v-2h26v5h-1v4h-1v3h-1v2H2v-5h1v-4h1z"/>
+      <path fill="#ccaaff" d="M5 11h27v2H5v4H3v-4h2z"/>
+      <path fill="#7947de" d="M2 23h27v2H2z"/>
+    </symbol>
+    <symbol id="i-heart" viewBox="0 0 28 24"><path fill="#f794ca" d="M2 2h2V0h6v2h2v2h4V2h2V0h6v2h2v2h2v8h-2v2h-2v2h-2v2h-2v2h-2v2h-2v2h-4v-2h-2v-2H8v-2H6v-2H4v-2H2v-2H0V4h2z"/><path fill="#d9579e" d="M26 6h2v6h-2v2h-2v2h-2v2h-2v2h-2v2h-2v2h-4v-2h-2v-2h5v-2h3v-2h2v-2h2v-2h2V9h2z"/><path fill="#fff2f8" d="M4 5h2V4h3v2H6v3H4z"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="M5.5 4a1.2 1.2 0 0 1 1.8-1L21 11a1.2 1.2 0 0 1 0 2L7.3 21a1.2 1.2 0 0 1-1.8-1Z"/></symbol>
+    <symbol id="i-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></symbol>
+  </svg>
+  <a class="skip" href="#main" data-en="Skip to content">Hoppa till innehållet</a>
+  <header class="top">
+    <div class="wrap bar">
+      <a class="brand" href="#start" aria-label="Walter.dev"><img src="assets/cat.svg" alt="" width="39" height="37">Walter<span>.dev</span></a>
+      <nav id="navigation" aria-label="Huvudmeny">
+        <a href="#start" aria-current="location" data-en="Home">Start</a>
+        <a href="#projekt" data-en="Projects">Projekt</a>
+        <a href="#om" data-en="About me">Om mig</a>
+        <a href="#kontakt" data-en="Contact">Kontakt</a>
+      </nav>
+      <div class="tools">
+        <button class="lang" aria-label="Switch to English" lang="en"><svg class="icon" aria-hidden="true"><use href="#i-globe"/></svg><span>EN</span></button>
+        <a class="github top-git" href="https://github.com/1x4x" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+          <svg class="icon" aria-hidden="true"><use href="#i-github"/></svg><span>GitHub</span>
+        </a>
+        <button class="nav-switch" aria-label="Meny" aria-expanded="false" aria-controls="navigation"><svg class="icon" aria-hidden="true"><use href="#i-menu"/></svg></button>
+      </div>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero" id="start" aria-labelledby="name">
+      <div class="hero-scene" aria-hidden="true">
+        <div class="dusk"></div>
+        <div class="art"><img src="assets/night.webp" alt="" width="1672" height="941" fetchpriority="high"></div>
+        <div class="stars"></div>
+      </div>
+      <div class="wrap hero-inner">
+        <div class="intro">
+          <p class="hello"><span aria-hidden="true">//</span> <span data-en="Hi, I’m">Hej, jag är</span></p>
+          <h1 id="name">Walter Schötz<span>.</span></h1>
+          <p class="job"><span data-en="Software developer">Systemutvecklare</span><i aria-hidden="true"></i></p>
+          <p class="lead" data-en="I build web apps and APIs in C# and .NET, from the data model to the user interface.">Jag bygger webbappar och API:er i C# och .NET, från datamodell till färdigt gränssnitt.</p>
+          <div class="actions">
+            <a href="#projekt" class="btn primary"><svg class="icon" aria-hidden="true"><use href="#i-code"/></svg><span data-en="View projects">Se projekt</span></a>
+            <a href="#kontakt" class="btn secondary"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg><span data-en="Get in touch">Kontakta mig</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="projekt" class="wrap projects" aria-labelledby="projects-title">
+      <div class="section-top">
+        <h2 id="projects-title"><svg class="pixel" aria-hidden="true"><use href="#i-folder"/></svg><span data-en="Selected projects">Utvalda projekt</span></h2>
+        <div class="filters" role="group" aria-label="Filtrera projekt">
+          <button data-filter="all" aria-pressed="true" data-en="All">Alla</button>
+          <button data-filter="web" aria-pressed="false" data-en="Web apps">Webbappar</button>
+          <button data-filter="api" aria-pressed="false" data-en="APIs">API:er</button>
+          <button data-filter="arch" aria-pressed="false" data-en="Architecture">Arkitektur</button>
+        </div>
+      </div>
+      <span class="sr" id="project-count" role="status"></span>
+      <div class="work-grid"></div>
+      <noscript><a href="https://github.com/1x4x?tab=repositories">Se mina projekt på GitHub</a></noscript>
+    </section>
+    <section id="om" class="about" aria-labelledby="about-title">
+      <div class="wrap about-layout">
+        <div>
+          <h2 id="about-title"><img src="assets/cat.svg" alt="" width="39" height="37"><span data-en="About me">Om mig</span></h2>
+          <p data-en="I’m Walter, a software developer who likes to work on both sides of an API. I often start with a practical question. How can someone change a restaurant menu without touching the code? When should a shop reorder a product?">Jag heter Walter och är systemutvecklare. Jag gillar att jobba på båda sidor av ett API. Ofta börjar jag med en praktisk fråga. Hur kan man ändra en restaurangmeny utan att röra koden? När behöver en butik beställa fler varor?</p>
+          <p data-en="I write the rules in C# and try them out in the interface. I like dark themes, clear controls and an occasional cat in a hoodie.">Jag skriver reglerna i C# och provar dem i gränssnittet. Jag gillar mörka teman, tydliga knappar och en och annan katt i hoodie.</p>
+        </div>
+        <div class="stack">
+          <h3 data-en="Tools I work with">Teknik jag använder</h3>
+          <dl>
+            <div><dt>Backend</dt><dd>C#, .NET, ASP.NET Core, REST</dd></div>
+            <div><dt data-en="Interfaces">Gränssnitt</dt><dd>Blazor, MVC, HTML, CSS</dd></div>
+            <div><dt data-en="Data">Datalagring</dt><dd>EF Core, MySQL, SQLite, JSON</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+    <section id="kontakt" class="wrap contact" aria-labelledby="contact-title">
+      <div class="contact-copy">
+        <h2 id="contact-title"><svg class="pixel" aria-hidden="true"><use href="#i-heart"/></svg><span data-en="Get in touch">Kontakta mig</span></h2>
+        <p data-en="Curious about the code or have an idea for a project? You can reach me on GitHub.">Har du en fråga om koden eller en idé till ett projekt? Du når mig på GitHub.</p>
+        <a href="https://github.com/1x4x" target="_blank" rel="noopener noreferrer" class="profile"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg>github.com/1x4x</a>
+      </div>
+      <div class="contact-method">
+        <label for="topic" data-en="What would you like to discuss?">Vad vill du prata om?</label>
+        <div class="topic-row">
+          <div class="select"><select id="topic"></select></div>
+          <a class="btn primary" id="issue-link" target="_blank" rel="noopener noreferrer" href="https://github.com/1x4x/1x4x/issues/new"><svg class="icon" aria-hidden="true"><use href="#i-chat"/></svg><span data-en="Write on GitHub">Skriv på GitHub</span></a>
+        </div>
+        <p class="hint" data-en="Opens a new GitHub issue. Anything you post there is public.">Öppnar ett nytt ärende på GitHub. Det du publicerar där är offentligt.</p>
+      </div>
+    </section>
+  </main>
+  <footer><div class="wrap"><span>© <span id="year"></span> Walter Schötz</span><a href="#start" data-en="Back to top">Till toppen</a></div></footer>
+  <dialog id="project" aria-labelledby="detail-title">
+    <div class="detail-body">
+      <div class="close-holder"><button class="close" aria-label="Stäng" autofocus><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button></div>
+      <div class="detail"></div>
+    </div>
+  </dialog>
+</body>
+</html>
