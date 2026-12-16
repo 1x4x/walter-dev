@@ -1,4 +1,4 @@
-# 🐱 Walter.dev · Walter Schötz
+# 🐱 walters.nu · Walter Schötz
 
 A Swedish and English portfolio of my C# and .NET projects. Open a project, try one of its features, then follow **View code** to the C# or Razor file behind it.
 
